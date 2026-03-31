@@ -1,0 +1,7 @@
+# Directories the scanner will traverse to auto-build tags.json
+# Add your project's context directories here
+
+roots = [
+    # "./contexts",                    # Local contexts folder
+    # "/path/to/your/project/rules",   # Absolute path to project rules
+]

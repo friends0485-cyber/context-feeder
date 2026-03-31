@@ -1,0 +1,27 @@
+[ag_001]
+title = "Project Architecture"
+tags = ["architecture", "structure", "pattern", "layer"]
+content = '''
+This project follows clean architecture:
+- /src/domain      — Business logic, entities, no framework deps
+- /src/application — Use cases, orchestration
+- /src/infra       — Database, external APIs, framework code
+- /src/ui          — React components, pages
+
+Rules:
+- Domain layer NEVER imports from infra or ui
+- Application layer only imports from domain
+- Dependency injection for all external services
+'''
+
+[ag_002]
+title = "Database Conventions"
+tags = ["database", "migration", "schema", "prisma"]
+content = '''
+Database rules:
+- All schema changes go through Prisma migrations
+- Never modify production DB directly
+- Migration naming: YYYYMMDD_description
+- Always add indexes for foreign keys
+- Use soft deletes (deletedAt) instead of hard deletes
+'''

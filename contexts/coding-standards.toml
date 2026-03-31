@@ -1,0 +1,34 @@
+[cs_001]
+title = "TypeScript Strict Mode"
+tags = ["typescript", "strict", "type", "interface"]
+content = '''
+Always use TypeScript strict mode.
+- Enable `strict: true` in tsconfig.json
+- No `any` types — use `unknown` and narrow with type guards
+- All function parameters and return types must be explicitly typed
+- Prefer interfaces over type aliases for object shapes
+'''
+
+[cs_002]
+title = "Testing Standards"
+tags = ["test", "testing", "jest", "coverage"]
+content = '''
+Testing requirements:
+- Write tests using Jest and React Testing Library
+- Minimum 80% code coverage
+- Every bug fix must include a regression test
+- Use `describe` / `it` blocks with descriptive names
+- Mock external dependencies, never real APIs in unit tests
+'''
+
+[cs_003]
+title = "Code Formatting"
+tags = ["style", "prettier", "format", "lint"]
+content = '''
+Formatting rules:
+- Prettier handles all formatting (no manual style debates)
+- ESLint for logic errors only (no style rules)
+- Run `npm run format` before committing
+- Max line length: 100 characters
+- Use single quotes, trailing commas, 2-space indent
+'''

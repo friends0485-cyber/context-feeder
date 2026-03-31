@@ -1,0 +1,28 @@
+{
+  "base_path": ".",
+  "last_scan": "",
+  "scan_roots": [],
+  "categories": {
+    "project_rules": {
+      "root": "contexts",
+      "files": [
+        "coding-standards.toml",
+        "architecture-guide.toml"
+      ],
+      "keywords": {
+        "cs_001": ["typescript", "strict", "type", "interface"],
+        "cs_002": ["test", "testing", "jest", "coverage"],
+        "cs_003": ["style", "prettier", "format", "lint"],
+        "ag_001": ["architecture", "structure", "pattern", "layer"],
+        "ag_002": ["database", "migration", "schema", "prisma"]
+      },
+      "tag_to_file": {
+        "cs_001": "coding-standards.toml",
+        "cs_002": "coding-standards.toml",
+        "cs_003": "coding-standards.toml",
+        "ag_001": "architecture-guide.toml",
+        "ag_002": "architecture-guide.toml"
+      }
+    }
+  }
+}
