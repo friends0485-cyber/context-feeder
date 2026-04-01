@@ -211,3 +211,8 @@ MIT — [LICENSE](LICENSE) 참조
 ---
 
 Made by **Leo KIM** · AI Automation Engineer · [@leokim_KR](https://x.com/leokim_KR)
+---
+
+## 📺 영상
+
+[![영상 보기](https://img.youtube.com/vi/9Z3eW1VVQ8c/maxresdefault.jpg)](https://youtu.be/9Z3eW1VVQ8c)
